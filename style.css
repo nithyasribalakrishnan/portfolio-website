@@ -1,0 +1,153 @@
+body{
+  margin:0;
+  font-family:system-ui;
+  background:#0b1220;
+  color:#e5e7eb;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:#0f172a;
+  position:sticky;
+  top:0;
+  border-bottom:1px solid #1f2937;
+}
+
+.logo{
+  font-weight:bold;
+  color:#38bdf8;
+}
+
+nav a{
+  color:#e5e7eb;
+  margin:0 15px;
+  text-decoration:none;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:55px;
+}
+
+.hero span{
+  color:#38bdf8;
+}
+
+.hero p{
+  color:#94a3b8;
+}
+
+/* BUTTONS */
+.buttons{
+  margin-top:20px;
+}
+
+.btn{
+  background:#38bdf8;
+  padding:12px 20px;
+  border-radius:25px;
+  text-decoration:none;
+  color:black;
+  font-weight:bold;
+  margin:10px;
+}
+
+.btn-outline{
+  border:1px solid #38bdf8;
+  padding:12px 20px;
+  border-radius:25px;
+  text-decoration:none;
+  color:#38bdf8;
+}
+
+/* SECTIONS */
+section{
+  padding:80px 60px;
+}
+
+h2{
+  color:#38bdf8;
+  margin-bottom:20px;
+}
+
+/* SKILLS */
+.skill-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:15px;
+}
+
+.skill-grid div{
+  background:#111827;
+  padding:15px;
+  text-align:center;
+  border-radius:10px;
+}
+
+/* PROJECTS */
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#111827;
+  padding:20px;
+  border-radius:12px;
+  transition:0.3s;
+  border:1px solid #1f2937;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#38bdf8;
+}
+
+/* CONTACT */
+form{
+  display:flex;
+  flex-direction:column;
+  max-width:400px;
+}
+
+input,textarea{
+  margin:10px 0;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#111827;
+  color:white;
+}
+
+button{
+  padding:12px;
+  background:#38bdf8;
+  border:none;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  border-top:1px solid #1f2937;
+}
